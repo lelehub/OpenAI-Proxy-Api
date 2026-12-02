@@ -132,3 +132,5 @@ cd src && yarn add body-parser@1.20.2 cross-fetch@3.1.5 eventsource-parser@0.1.0
    <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=lelehub/OpenAI-Proxy-Api&type=date&legend=bottom-right" />
  </picture>
 </a>
+
+| [APITokens 算力中转站](https://v1.apitokens.market) | https://v1.apitokens.market/v1 | 兼容 Cursor/Cline/Cherry Studio/LobeChat，按量计费不过期，支持加密充值 | [实时监控](https://github.com/giorggios/apitokens-status) |
